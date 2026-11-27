@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #172554, #312e81);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.10);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #dbeafe;
+    margin-bottom: 22px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    font-size: 18px;
+}
+
+#restart-button {
+    border: none;
+    background: #fbbf24;
+    color: #1e1b4b;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#restart-button:hover {
+    background: #f59e0b;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.card {
+    height: 95px;
+    border: none;
+    border-radius: 12px;
+    background: #e0e7ff;
+    color: #1e1b4b;
+    font-size: 38px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.04);
+}
+
+.card.matched {
+    background: #86efac;
+    cursor: default;
+}
+
+.card:disabled {
+    cursor: default;
+}
+
+.message {
+    min-height: 28px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fde68a;
+}
+
+@media (max-width: 450px) {
+    .game-container {
+        padding: 16px;
+    }
+
+    .card {
+        height: 72px;
+        font-size: 30px;
+    }
+
+    .game-board {
+        gap: 7px;
+    }
+}
